@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 22:35 01.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 01:20 03.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -4391,7 +4391,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C31</id>
-<qty>55</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C31</url>
 <price qty="1" costPrice="829.6" rPrice="995.52"/>
 <categoryId>4</categoryId>
@@ -4601,7 +4601,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C21</id>
-<qty>35</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C21</url>
 <price qty="1" costPrice="829.6" rPrice="995.52"/>
 <categoryId>4</categoryId>
@@ -4636,7 +4636,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C203</id>
-<qty>11</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C203</url>
 <price qty="1" costPrice="1850.33" rPrice="2220.4"/>
 <categoryId>4</categoryId>
@@ -5091,7 +5091,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C323</id>
-<qty>737</qty>
+<qty>701</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C323</url>
 <price qty="1" costPrice="2174.65" rPrice="2609.58"/>
 <categoryId>4</categoryId>
@@ -5266,7 +5266,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C41</id>
-<qty>74</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C41</url>
 <price qty="1" costPrice="791.98" rPrice="950.38"/>
 <categoryId>4</categoryId>
@@ -5476,7 +5476,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C61</id>
-<qty>362</qty>
+<qty>352</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C61</url>
 <price qty="1" costPrice="613.05" rPrice="735.66"/>
 <categoryId>4</categoryId>
@@ -7039,7 +7039,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C163</id>
-<qty>52</qty>
+<qty>16</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C163</url>
 <price qty="1" costPrice="1850.33" rPrice="2220.4"/>
 <categoryId>4</categoryId>
@@ -7319,7 +7319,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C101</id>
-<qty>227</qty>
+<qty>191</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C101</url>
 <price qty="1" costPrice="540.87" rPrice="649.04"/>
 <categoryId>4</categoryId>
@@ -9292,7 +9292,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM163C163</id>
-<qty>30</qty>
+<qty>31</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM163C163</url>
 <price qty="1" costPrice="2391.2" rPrice="2869.44"/>
 <categoryId>4</categoryId>
@@ -10630,7 +10630,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME20</id>
-<qty>70</qty>
+<qty>66</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME20</url>
 <price qty="1" costPrice="3925.35" rPrice="4710.42"/>
 <categoryId>60</categoryId>
@@ -10660,7 +10660,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME16</id>
-<qty>108</qty>
+<qty>106</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME16</url>
 <price qty="1" costPrice="3836.9" rPrice="4604.28"/>
 <categoryId>60</categoryId>
@@ -10690,7 +10690,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME14</id>
-<qty>234</qty>
+<qty>229</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME14</url>
 <price qty="1" costPrice="3821.65" rPrice="4585.98"/>
 <categoryId>60</categoryId>
@@ -10720,7 +10720,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME10</id>
-<qty>153</qty>
+<qty>148</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME10</url>
 <price qty="1" costPrice="3821.65" rPrice="4585.98"/>
 <categoryId>60</categoryId>
@@ -10780,7 +10780,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME07</id>
-<qty>73</qty>
+<qty>71</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME07</url>
 <price qty="1" costPrice="3807.42" rPrice="4568.9"/>
 <categoryId>60</categoryId>
@@ -12877,7 +12877,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>RVJBLACK</id>
-<qty>4296</qty>
+<qty>4224</qty>
 <url>https://www.prompower.ru/catalog/relays/relays-accessories/RVJBLACK</url>
 <price qty="1" costPrice="630.33" rPrice="756.4"/>
 <categoryId>34</categoryId>
@@ -12943,7 +12943,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>CPSEM05PS</id>
-<qty>1</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-accessories/CPSEM05PS</url>
 <price qty="1" costPrice="1703.72" rPrice="1942.24"/>
 <categoryId>55</categoryId>
@@ -13956,7 +13956,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>CME05A05PS</id>
-<qty>11</qty>
+<qty>31</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-accessories/CME05A05PS</url>
 <price qty="1" costPrice="1319.53" rPrice="1504.26"/>
 <categoryId>55</categoryId>
@@ -16250,7 +16250,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>MDR2024</id>
-<qty>288</qty>
+<qty>286</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-mdr/MDR2024</url>
 <price qty="1" costPrice="1503.65" rPrice="1804.38"/>
 <categoryId>101</categoryId>
@@ -16352,7 +16352,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>MDR6012</id>
-<qty>131</qty>
+<qty>126</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-mdr/MDR6012</url>
 <price qty="1" costPrice="2220.4" rPrice="2664.48"/>
 <categoryId>101</categoryId>
@@ -16420,7 +16420,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>NDR10024</id>
-<qty>434</qty>
+<qty>432</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR10024</url>
 <price qty="1" costPrice="2634.18" rPrice="3161.02"/>
 <categoryId>30</categoryId>
@@ -16861,7 +16861,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>NDR24024</id>
-<qty>318</qty>
+<qty>316</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR24024</url>
 <price qty="1" costPrice="4778.33" rPrice="5734.0"/>
 <categoryId>30</categoryId>
@@ -26753,7 +26753,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGVAE11</id>
-<qty>84</qty>
+<qty>70</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-auxilliary-contacts/PGVAE11</url>
 <price qty="1" costPrice="1067.5" rPrice="1281.0"/>
 <categoryId>61</categoryId>
@@ -30869,7 +30869,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KJ112D04PADS1250TA</id>
-<qty>383</qty>
+<qty>386</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KJ112D04PADS1250TA</url>
 <price qty="1" costPrice="1776.12" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -30957,7 +30957,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KT208D04NAD345LY</id>
-<qty>118</qty>
+<qty>103</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT208D04NAD345LY</url>
 <price qty="1" costPrice="2009.95" rPrice="2411.94"/>
 <categoryId>76</categoryId>
@@ -32113,7 +32113,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KJTJ12S45MTA</id>
-<qty>122</qty>
+<qty>121</qty>
 <url>https://www.prompower.ru/catalog/sensor-cables/KJTJ12S45MTA</url>
 <price qty="1" costPrice="1454.85" rPrice="1745.82"/>
 <categoryId>36</categoryId>
@@ -37961,7 +37961,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PP2RF08SL</id>
-<qty>2797</qty>
+<qty>2792</qty>
 <url>https://www.prompower.ru/catalog/relays/relay-terminal/PP2RF08SL</url>
 <price qty="1" costPrice="616.1" rPrice="739.32"/>
 <categoryId>23</categoryId>
@@ -37989,7 +37989,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PPYF14ESNB</id>
-<qty>4668</qty>
+<qty>4653</qty>
 <url>https://www.prompower.ru/catalog/relays/relay-terminal/PPYF14ESNB</url>
 <price qty="1" costPrice="553.07" rPrice="663.68"/>
 <categoryId>23</categoryId>
@@ -39302,7 +39302,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PLC1D09BD</id>
-<qty>159</qty>
+<qty>158</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-contactors/PLC1D09BD</url>
 <price qty="1" costPrice="4447.92" rPrice="5337.5"/>
 <categoryId>62</categoryId>
@@ -39337,7 +39337,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PLC1D09M7</id>
-<qty>115</qty>
+<qty>105</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-contactors/PLC1D09M7</url>
 <price qty="1" costPrice="1603.28" rPrice="1923.94"/>
 <categoryId>62</categoryId>
@@ -39477,7 +39477,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PLC1D18M7</id>
-<qty>112</qty>
+<qty>106</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-contactors/PLC1D18M7</url>
 <price qty="1" costPrice="1937.77" rPrice="2325.32"/>
 <categoryId>62</categoryId>
@@ -40100,7 +40100,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMY4NDC24</id>
-<qty>2464</qty>
+<qty>2449</qty>
 <url>https://www.prompower.ru/catalog/relays/mini-relays/PMY4NDC24</url>
 <price qty="1" costPrice="863.15" rPrice="1035.78"/>
 <categoryId>9</categoryId>
@@ -40134,7 +40134,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>JLC1K1210AC220</id>
-<qty>73</qty>
+<qty>1</qty>
 <url>https://www.prompower.ru/catalog/nka/mini-contactors/JLC1K1210AC220</url>
 <price qty="1" costPrice="485.7" rPrice="514.84"/>
 <categoryId>24</categoryId>
@@ -41410,7 +41410,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMPE4AD</id>
-<qty>132</qty>
+<qty>60</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-modules/PMPE4AD</url>
 <price qty="1" costPrice="14727.75" rPrice="16789.64"/>
 <categoryId>47</categoryId>
@@ -41641,7 +41641,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMP01E4AD</id>
-<qty>2</qty>
+<qty>1</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-pmp301-modules/PMP01E4AD</url>
 <price qty="1" costPrice="12720.11" rPrice="14500.92"/>
 <categoryId>74</categoryId>
@@ -81474,7 +81474,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310EN1</id>
-<qty>43</qty>
+<qty>42</qty>
 <url>https://www.prompower.ru/catalog/inverters/inverter-options/PD310EN1</url>
 <price qty="1" costPrice="10327.3" rPrice="12392.76"/>
 <categoryId>21</categoryId>
@@ -81592,7 +81592,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>DRMK1</id>
-<qty>20</qty>
+<qty>19</qty>
 <url>https://www.prompower.ru/catalog/inverters/inverter-options/DRMK1</url>
 <price qty="1" costPrice="1043.1" rPrice="1159.0"/>
 <categoryId>21</categoryId>
@@ -102233,7 +102233,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD100AB022</id>
-<qty>21</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd100/PD100AB022</url>
 <price qty="1" costPrice="9531.25" rPrice="10590.28"/>
 <categoryId>13</categoryId>
@@ -102739,7 +102739,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD150A4150B</id>
-<qty>18</qty>
+<qty>19</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd150/PD150A4150B</url>
 <price qty="1" costPrice="31125.25" rPrice="37350.3"/>
 <categoryId>70</categoryId>
@@ -103019,7 +103019,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD150A4055B</id>
-<qty>55</qty>
+<qty>49</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd150/PD150A4055B</url>
 <price qty="1" costPrice="15928.12" rPrice="19113.74"/>
 <categoryId>70</categoryId>
@@ -103337,7 +103337,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210AB007B</id>
-<qty>34</qty>
+<qty>33</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210AB007B</url>
 <price qty="1" costPrice="16284.97" rPrice="19541.96"/>
 <categoryId>49</categoryId>
@@ -103495,7 +103495,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4007B</id>
-<qty>95</qty>
+<qty>92</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4007B</url>
 <price qty="1" costPrice="18121.07" rPrice="21745.28"/>
 <categoryId>49</categoryId>
@@ -103536,7 +103536,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4015B</id>
-<qty>6</qty>
+<qty>3</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4015B</url>
 <price qty="1" costPrice="18766.65" rPrice="22519.98"/>
 <categoryId>49</categoryId>
@@ -103577,7 +103577,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4022B</id>
-<qty>58</qty>
+<qty>55</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4022B</url>
 <price qty="1" costPrice="20603.77" rPrice="24724.52"/>
 <categoryId>49</categoryId>
@@ -103618,7 +103618,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4040B</id>
-<qty>129</qty>
+<qty>130</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4040B</url>
 <price qty="1" costPrice="25121.83" rPrice="30146.2"/>
 <categoryId>49</categoryId>
@@ -103700,7 +103700,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4075B</id>
-<qty>30</qty>
+<qty>29</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4075B</url>
 <price qty="1" costPrice="39569.68" rPrice="47483.62"/>
 <categoryId>49</categoryId>
@@ -103782,7 +103782,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4075B</id>
-<qty>52</qty>
+<qty>51</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4075B</url>
 <price qty="1" costPrice="49995.6" rPrice="59994.72"/>
 <categoryId>42</categoryId>
@@ -105922,7 +105922,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4750B</id>
-<qty>13</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4750B</url>
 <price qty="1" costPrice="305236.88" rPrice="366284.26"/>
 <categoryId>42</categoryId>
@@ -107897,7 +107897,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4015B</id>
-<qty>84</qty>
+<qty>83</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4015B</url>
 <price qty="1" costPrice="25717.6" rPrice="30861.12"/>
 <categoryId>42</categoryId>
@@ -107948,7 +107948,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4022B</id>
-<qty>56</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4022B</url>
 <price qty="1" costPrice="27703.15" rPrice="33243.78"/>
 <categoryId>42</categoryId>
@@ -108444,7 +108444,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310D4150B</id>
-<qty>6</qty>
+<qty>5</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310-ip54/PD310D4150B</url>
 <price qty="1" costPrice="74115.0" rPrice="82350.0"/>
 <categoryId>51</categoryId>
@@ -108671,7 +108671,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMP2060RE</id>
-<qty>145</qty>
+<qty>109</qty>
 <url>https://www.prompower.ru/catalog/plc/pmp20/PMP2060RE</url>
 <price qty="1" costPrice="32963.54" rPrice="37578.44"/>
 <categoryId>45</categoryId>
@@ -109512,7 +109512,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PPS1G0612</id>
-<qty>232</qty>
+<qty>195</qty>
 <url>https://www.prompower.ru/catalog/ethernet-switch/PPS1G0612</url>
 <price qty="1" costPrice="10923.07" rPrice="13107.68"/>
 <categoryId>19</categoryId>
@@ -110959,7 +110959,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PG2R2SDC24</id>
-<qty>3316</qty>
+<qty>3311</qty>
 <url>https://www.prompower.ru/catalog/relays/common-relays/PG2R2SDC24</url>
 <price qty="1" costPrice="538.83" rPrice="646.6"/>
 <categoryId>10</categoryId>
@@ -111055,7 +111055,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PG2R1SDC24</id>
-<qty>3155</qty>
+<qty>3153</qty>
 <url>https://www.prompower.ru/catalog/relays/common-relays/PG2R1SDC24</url>
 <price qty="1" costPrice="539.85" rPrice="647.82"/>
 <categoryId>10</categoryId>
@@ -111343,7 +111343,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PG2RVSR500DC24</id>
-<qty>5295</qty>
+<qty>5007</qty>
 <url>https://www.prompower.ru/catalog/relays/thin-relays/PG2RVSR500DC24</url>
 <price qty="1" costPrice="949.57" rPrice="1139.48"/>
 <categoryId>11</categoryId>
@@ -119745,7 +119745,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PSM6S80CS30B320P7</id>
-<qty>11</qty>
+<qty>31</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-motors/PSM6S80CS30B320P7</url>
 <price qty="1" costPrice="25762.33" rPrice="29369.06"/>
 <categoryId>53</categoryId>
@@ -122498,7 +122498,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PSD5C120P7PTA</id>
-<qty>14</qty>
+<qty>24</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-drivers/PSD5C120P7PTA</url>
 <price qty="1" costPrice="27210.28" rPrice="31019.72"/>
 <categoryId>54</categoryId>
@@ -123687,7 +123687,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PSD5L120P7PTA</id>
-<qty>0</qty>
+<qty>9</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-drivers/PSD5L120P7PTA</url>
 <price qty="1" costPrice="24612.96" rPrice="28058.78"/>
 <categoryId>54</categoryId>
@@ -139851,7 +139851,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S05047T5A</id>
-<qty>0</qty>
+<qty>25</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-050/P2S05047T5A</url>
 <price qty="1" costPrice="20956.55" rPrice="25147.86"/>
 <categoryId>68</categoryId>
@@ -139921,7 +139921,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S050437A</id>
-<qty>6</qty>
+<qty>11</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-050/P2S050437A</url>
 <price qty="1" costPrice="39979.4" rPrice="47975.28"/>
 <categoryId>68</categoryId>
@@ -140131,7 +140131,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S050455A</id>
-<qty>4</qty>
+<qty>9</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-050/P2S050455A</url>
 <price qty="1" costPrice="63987.98" rPrice="76785.58"/>
 <categoryId>68</categoryId>
@@ -140166,7 +140166,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S050455B</id>
-<qty>0</qty>
+<qty>1</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-050/P2S050455B</url>
 <price qty="1" costPrice="63987.98" rPrice="76785.58"/>
 <categoryId>68</categoryId>
@@ -140201,7 +140201,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S05045T5A</id>
-<qty>0</qty>
+<qty>23</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-050/P2S05045T5A</url>
 <price qty="1" costPrice="16378.5" rPrice="19654.2"/>
 <categoryId>68</categoryId>
@@ -140796,7 +140796,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100422BB</id>
-<qty>1</qty>
+<qty>6</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100422BB</url>
 <price qty="1" costPrice="40233.57" rPrice="48280.28"/>
 <categoryId>27</categoryId>
@@ -140901,7 +140901,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100430BA</id>
-<qty>10</qty>
+<qty>25</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100430BA</url>
 <price qty="1" costPrice="43743.1" rPrice="52491.72"/>
 <categoryId>27</categoryId>
@@ -140936,7 +140936,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100430BB</id>
-<qty>4</qty>
+<qty>14</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100430BB</url>
 <price qty="1" costPrice="43743.1" rPrice="52491.72"/>
 <categoryId>27</categoryId>
@@ -140971,7 +140971,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100437BA</id>
-<qty>11</qty>
+<qty>16</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100437BA</url>
 <price qty="1" costPrice="45727.63" rPrice="54873.16"/>
 <categoryId>27</categoryId>
@@ -141006,7 +141006,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100437BB</id>
-<qty>2</qty>
+<qty>7</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100437BB</url>
 <price qty="1" costPrice="45727.63" rPrice="54873.16"/>
 <categoryId>27</categoryId>
@@ -141111,7 +141111,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100445BA</id>
-<qty>3</qty>
+<qty>8</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100445BA</url>
 <price qty="1" costPrice="67955.02" rPrice="81546.02"/>
 <categoryId>27</categoryId>
@@ -141146,7 +141146,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100455BA</id>
-<qty>1</qty>
+<qty>21</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100455BA</url>
 <price qty="1" costPrice="77314.45" rPrice="92777.34"/>
 <categoryId>27</categoryId>
@@ -141216,7 +141216,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S10045T5BB</id>
-<qty>0</qty>
+<qty>14</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S10045T5BB</url>
 <price qty="1" costPrice="19735.53" rPrice="23682.64"/>
 <categoryId>27</categoryId>
@@ -141251,7 +141251,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100475BA</id>
-<qty>13</qty>
+<qty>23</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100475BA</url>
 <price qty="1" costPrice="98422.48" rPrice="118106.98"/>
 <categoryId>27</categoryId>
@@ -141286,7 +141286,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S10047T5BA</id>
-<qty>24</qty>
+<qty>37</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S10047T5BA</url>
 <price qty="1" costPrice="24771.08" rPrice="29725.3"/>
 <categoryId>27</categoryId>
@@ -141321,7 +141321,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S10047T5BB</id>
-<qty>1</qty>
+<qty>6</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S10047T5BB</url>
 <price qty="1" costPrice="24771.08" rPrice="29725.3"/>
 <categoryId>27</categoryId>
@@ -141426,7 +141426,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100411BA</id>
-<qty>17</qty>
+<qty>72</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100411BA</url>
 <price qty="1" costPrice="24771.08" rPrice="29725.3"/>
 <categoryId>27</categoryId>
@@ -141461,7 +141461,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100411BB</id>
-<qty>2</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100411BB</url>
 <price qty="1" costPrice="24771.08" rPrice="29725.3"/>
 <categoryId>27</categoryId>
@@ -141496,7 +141496,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100415BA</id>
-<qty>35</qty>
+<qty>45</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100415BA</url>
 <price qty="1" costPrice="35757.18" rPrice="42908.62"/>
 <categoryId>27</categoryId>
@@ -141531,7 +141531,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100415BB</id>
-<qty>1</qty>
+<qty>21</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100415BB</url>
 <price qty="1" costPrice="35757.18" rPrice="42908.62"/>
 <categoryId>27</categoryId>
@@ -141601,7 +141601,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S100418BB</id>
-<qty>2</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-100/P2S100418BB</url>
 <price qty="1" costPrice="37283.2" rPrice="44739.84"/>
 <categoryId>27</categoryId>
@@ -164134,7 +164134,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>1LE90221AB421AA4</id>
-<qty>43</qty>
+<qty>36</qty>
 <url>https://www.prompower.ru/catalog/motors/ie1-motors/1LE90221AB421AA4</url>
 <price qty="1" costPrice="52272.05" rPrice="58021.98"/>
 <categoryId>31</categoryId>
@@ -165776,7 +165776,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>DL5EBK5</id>
-<qty>13</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/emi-filters/DL5EBK5</url>
 <price qty="1" costPrice="12710.37" rPrice="15252.44"/>
 <categoryId>72</categoryId>
@@ -166273,7 +166273,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>UN8402AH100AA0</id>
-<qty>1945</qty>
+<qty>1825</qty>
 <price qty="1" costPrice="281.46" rPrice="320.86"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -166610,7 +166610,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>UN8300EH100AA0</id>
-<qty>7243</qty>
+<qty>7188</qty>
 <price qty="1" costPrice="191.56" rPrice="218.38"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -168014,7 +168014,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>UN3411CH020AE0</id>
-<qty>54</qty>
+<qty>53</qty>
 <price qty="1" costPrice="55995.86" rPrice="63835.28"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
