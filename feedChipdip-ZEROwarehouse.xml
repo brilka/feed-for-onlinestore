@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 01:20 03.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 04:41 04.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -160380,7 +160380,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 <id>IPSEN01</id>
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/stainless-steel-cabinets/IPSEN01</url>
-<price qty="1" costPrice="1830.0" rPrice="1555.5"/>
+<price qty="1" costPrice="1376.55" rPrice="1555.5"/>
 <categoryId>103</categoryId>
 <picture>https://brilka.github.io/feed-for-onlinestore/1.png</picture>
 <picture>https://brilka.github.io/feed-for-onlinestore/2.png</picture>
