@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 04:41 04.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 11:44 05.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -4780,7 +4780,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>ESM263C252</id>
-<qty>25</qty>
+<qty>23</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C252</url>
 <price qty="1" costPrice="1108.32" rPrice="1440.82"/>
 <categoryId>4</categoryId>
@@ -5608,7 +5608,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>ESM263C41</id>
-<qty>0</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C41</url>
 <price qty="1" costPrice="731.06" rPrice="950.38"/>
 <categoryId>4</categoryId>
@@ -7504,7 +7504,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>ESM263C161</id>
-<qty>426</qty>
+<qty>425</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C161</url>
 <price qty="1" costPrice="476.74" rPrice="619.76"/>
 <categoryId>4</categoryId>
@@ -9480,7 +9480,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>ESM163C252</id>
-<qty>22</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM163C252</url>
 <price qty="1" costPrice="1830.0" rPrice="2379.0"/>
 <categoryId>4</categoryId>
@@ -13387,7 +13387,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>USBCOMPS</id>
-<qty>76</qty>
+<qty>77</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-accessories/USBCOMPS</url>
 <price qty="1" costPrice="600.93" rPrice="727.12"/>
 <categoryId>75</categoryId>
@@ -15371,7 +15371,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>CMBE05A10PS</id>
-<qty>21</qty>
+<qty>20</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-accessories/CMBE05A10PS</url>
 <price qty="1" costPrice="2246.41" rPrice="2718.16"/>
 <categoryId>55</categoryId>
@@ -15515,7 +15515,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>CPSEBM10PS</id>
-<qty>2</qty>
+<qty>1</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-accessories/CPSEBM10PS</url>
 <price qty="1" costPrice="3409.95" rPrice="4126.04"/>
 <categoryId>55</categoryId>
@@ -15788,7 +15788,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>DB9F</id>
-<qty>112</qty>
+<qty>113</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-accessories/DB9F</url>
 <price qty="1" costPrice="721.92" rPrice="873.52"/>
 <categoryId>55</categoryId>
@@ -16635,7 +16635,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>HDR1512</id>
-<qty>44</qty>
+<qty>42</qty>
 <url>https://www.prompower.ru/catalog/power-hdr/HDR1512</url>
 <price qty="1" costPrice="1273.49" rPrice="1655.54"/>
 <categoryId>29</categoryId>
@@ -16670,7 +16670,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>HDR1524</id>
-<qty>3</qty>
+<qty>2</qty>
 <url>https://www.prompower.ru/catalog/power-hdr/HDR1524</url>
 <price qty="1" costPrice="1273.49" rPrice="1655.54"/>
 <categoryId>29</categoryId>
@@ -17264,7 +17264,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>NDR12024</id>
-<qty>1082</qty>
+<qty>1067</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR12024</url>
 <price qty="1" costPrice="3067.83" rPrice="3988.18"/>
 <categoryId>30</categoryId>
@@ -17439,7 +17439,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>NDR48024</id>
-<qty>77</qty>
+<qty>73</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR48024</url>
 <price qty="1" costPrice="9504.74" rPrice="12356.16"/>
 <categoryId>30</categoryId>
@@ -31615,7 +31615,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KJ208D02PADS845TA</id>
-<qty>315</qty>
+<qty>307</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KJ208D02PADS845TA</url>
 <price qty="1" costPrice="1855.34" rPrice="2411.94"/>
 <categoryId>76</categoryId>
@@ -31799,7 +31799,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KT112D08NBD350LY</id>
-<qty>101</qty>
+<qty>100</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT112D08NBD350LY</url>
 <price qty="1" costPrice="1639.49" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -31859,7 +31859,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KT112D08PAD350TA</id>
-<qty>71</qty>
+<qty>61</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT112D08PAD350TA</url>
 <price qty="1" costPrice="1639.49" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -32043,7 +32043,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KT208D04PADS845LY</id>
-<qty>155</qty>
+<qty>132</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT208D04PADS845LY</url>
 <price qty="1" costPrice="1855.34" rPrice="2411.94"/>
 <categoryId>76</categoryId>
@@ -32103,7 +32103,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KT208D04PAD345TA</id>
-<qty>36</qty>
+<qty>58</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT208D04PAD345TA</url>
 <price qty="1" costPrice="1855.34" rPrice="2411.94"/>
 <categoryId>76</categoryId>
@@ -32164,7 +32164,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KJ112D04NAD350TA</id>
-<qty>68</qty>
+<qty>28</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KJ112D04NAD350TA</url>
 <price qty="1" costPrice="1639.49" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -33859,7 +33859,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>JAML15XL4PS</id>
-<qty>10</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/servo-cables-and-terminals/JAML15XL4PS</url>
 <price qty="1" costPrice="2045.77" rPrice="2475.38"/>
 <picture>https://www.prompower.ru/catalog/products/jam-l15_c10.jpg</picture>
@@ -41891,7 +41891,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PMY4NDC24</id>
-<qty>2449</qty>
+<qty>2447</qty>
 <url>https://www.prompower.ru/catalog/relays/mini-relays/PMY4NDC24</url>
 <price qty="1" costPrice="796.75" rPrice="1035.78"/>
 <categoryId>9</categoryId>
@@ -41926,7 +41926,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>JLC1K1210AC220</id>
-<qty>1</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/nka/mini-contactors/JLC1K1210AC220</url>
 <price qty="1" costPrice="455.61" rPrice="514.84"/>
 <categoryId>24</categoryId>
@@ -42031,7 +42031,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>JLC1K0910AC220</id>
-<qty>418</qty>
+<qty>417</qty>
 <url>https://www.prompower.ru/catalog/nka/mini-contactors/JLC1K0910AC220</url>
 <price qty="1" costPrice="455.61" rPrice="514.84"/>
 <categoryId>24</categoryId>
@@ -42067,7 +42067,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PLP1K1201BD</id>
-<qty>61</qty>
+<qty>63</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-mini-contactors/PLP1K1201BD</url>
 <price qty="1" costPrice="3755.72" rPrice="4882.44"/>
 <categoryId>63</categoryId>
@@ -43241,7 +43241,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PMPE4AD</id>
-<qty>60</qty>
+<qty>59</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-modules/PMPE4AD</url>
 <price qty="1" costPrice="13875.74" rPrice="16789.64"/>
 <categoryId>47</categoryId>
@@ -84910,7 +84910,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310PG1TTL</id>
-<qty>119</qty>
+<qty>120</qty>
 <url>https://www.prompower.ru/catalog/inverters/inverter-options/PD310PG1TTL</url>
 <price qty="1" costPrice="4812.43" rPrice="6256.16"/>
 <categoryId>21</categoryId>
@@ -107136,7 +107136,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD150A4022B</id>
-<qty>23</qty>
+<qty>22</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd150/PD150A4022B</url>
 <price qty="1" costPrice="9401.51" rPrice="12221.96"/>
 <categoryId>70</categoryId>
@@ -107544,7 +107544,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD210AB007B</id>
-<qty>33</qty>
+<qty>34</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210AB007B</url>
 <price qty="1" costPrice="15032.28" rPrice="19541.96"/>
 <categoryId>49</categoryId>
@@ -107706,7 +107706,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD210A4007B</id>
-<qty>92</qty>
+<qty>89</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4007B</url>
 <price qty="1" costPrice="16727.14" rPrice="21745.28"/>
 <categoryId>49</categoryId>
@@ -107832,7 +107832,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD210A4040B</id>
-<qty>130</qty>
+<qty>129</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4040B</url>
 <price qty="1" costPrice="23189.38" rPrice="30146.2"/>
 <categoryId>49</categoryId>
@@ -108000,7 +108000,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310A4075B</id>
-<qty>47</qty>
+<qty>35</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4075B</url>
 <price qty="1" costPrice="46149.78" rPrice="59994.72"/>
 <categoryId>42</categoryId>
@@ -108102,7 +108102,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310A4110B</id>
-<qty>6</qty>
+<qty>1</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4110B</url>
 <price qty="1" costPrice="58111.42" rPrice="75544.84"/>
 <categoryId>42</categoryId>
@@ -108518,7 +108518,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310A4185B</id>
-<qty>23</qty>
+<qty>11</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4185B</url>
 <price qty="1" costPrice="79742.95" rPrice="103665.84"/>
 <categoryId>42</categoryId>
@@ -109246,7 +109246,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310A4370B</id>
-<qty>6</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4370B</url>
 <price qty="1" costPrice="145965.49" rPrice="189755.14"/>
 <categoryId>42</categoryId>
@@ -112945,7 +112945,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PMP2030T4E</id>
-<qty>29</qty>
+<qty>28</qty>
 <url>https://www.prompower.ru/catalog/plc/pmp20/PMP2030T4E</url>
 <price qty="1" costPrice="24628.88" rPrice="29800.94"/>
 <categoryId>45</categoryId>
@@ -115420,7 +115420,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PG2R2SAC24</id>
-<qty>270</qty>
+<qty>269</qty>
 <url>https://www.prompower.ru/catalog/relays/common-relays/PG2R2SAC24</url>
 <price qty="1" costPrice="652.23" rPrice="847.9"/>
 <categoryId>10</categoryId>
@@ -115684,7 +115684,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PG2RVSR700AC230</id>
-<qty>9264</qty>
+<qty>9234</qty>
 <url>https://www.prompower.ru/catalog/relays/thin-relays/PG2RVSR700AC230</url>
 <price qty="1" costPrice="1019.17" rPrice="1324.92"/>
 <categoryId>11</categoryId>
@@ -115717,7 +115717,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PG2RVSR500AC230</id>
-<qty>7389</qty>
+<qty>7388</qty>
 <url>https://www.prompower.ru/catalog/relays/thin-relays/PG2RVSR500AC230</url>
 <price qty="1" costPrice="1043.57" rPrice="1356.64"/>
 <categoryId>11</categoryId>
@@ -124046,7 +124046,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PSM6H180CS15B243P0</id>
-<qty>26</qty>
+<qty>28</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-motors/PSM6H180CS15B243P0</url>
 <price qty="1" costPrice="70369.8" rPrice="85147.46"/>
 <categoryId>53</categoryId>
@@ -124767,7 +124767,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PSM6S60CM30B320P4</id>
-<qty>6</qty>
+<qty>5</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-motors/PSM6S60CM30B320P4</url>
 <price qty="1" costPrice="25957.77" rPrice="31408.9"/>
 <categoryId>53</categoryId>
@@ -127331,7 +127331,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PSD5C120P4PTA</id>
-<qty>7</qty>
+<qty>6</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-drivers/PSD5C120P4PTA</url>
 <price qty="1" costPrice="25143.09" rPrice="30423.14"/>
 <categoryId>54</categoryId>
@@ -128296,7 +128296,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PSD5F43P0PTAH</id>
-<qty>3</qty>
+<qty>5</qty>
 <url>https://www.prompower.ru/catalog/servo/servo-drivers/PSD5F43P0PTAH</url>
 <price qty="1" costPrice="63268.6" rPrice="76555.0"/>
 <categoryId>54</categoryId>
@@ -148106,7 +148106,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PKLR300N</id>
-<qty>88</qty>
+<qty>73</qty>
 <url>https://www.prompower.ru/catalog/photo-sensors/PKLR300N</url>
 <price qty="1" costPrice="2982.54" rPrice="2535.16"/>
 <categoryId>16</categoryId>
@@ -171159,7 +171159,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>1LE93030EA421AA4</id>
-<qty>1</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/motors/ie1-motors/1LE93030EA421AA4</url>
 <price qty="1" costPrice="39089.63" rPrice="46125.76"/>
 <categoryId>31</categoryId>
@@ -171760,7 +171760,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>DL35EBK5</id>
-<qty>25</qty>
+<qty>22</qty>
 <url>https://www.prompower.ru/catalog/emi-filters/DL35EBK5</url>
 <price qty="1" costPrice="24060.28" rPrice="31278.36"/>
 <categoryId>72</categoryId>
@@ -172369,7 +172369,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN8402AH100AA0</id>
-<qty>1825</qty>
+<qty>1725</qty>
 <price qty="1" costPrice="265.17" rPrice="320.86"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -172504,7 +172504,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN3921AM000AA0</id>
-<qty>390</qty>
+<qty>389</qty>
 <price qty="1" costPrice="1349.06" rPrice="1632.36"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -175655,7 +175655,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2211BF320XB0</id>
-<qty>87</qty>
+<qty>112</qty>
 <price qty="1" costPrice="6505.32" rPrice="7871.44"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -175790,7 +175790,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2221HH320XB0</id>
-<qty>54</qty>
+<qty>53</qty>
 <price qty="1" costPrice="10071.55" rPrice="12186.58"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
