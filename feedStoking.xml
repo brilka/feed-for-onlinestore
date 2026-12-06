@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 11:44 05.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 11:29 06.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -163537,7 +163537,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>1LE90032BA233AA4</id>
-<qty>1</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/motors/ie1-motors/1LE90032BA233AA4</url>
 <price qty="1" costPrice="461200.67" rPrice="511932.74"/>
 <categoryId>31</categoryId>
