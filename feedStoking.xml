@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 15:02 16.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 09:50 17.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -4426,7 +4426,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C253</id>
-<qty>68</qty>
+<qty>67</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C253</url>
 <price qty="1" costPrice="1814.75" rPrice="2177.7"/>
 <categoryId>4</categoryId>
@@ -4636,7 +4636,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C203</id>
-<qty>12</qty>
+<qty>8</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C203</url>
 <price qty="1" costPrice="1850.33" rPrice="2220.4"/>
 <categoryId>4</categoryId>
@@ -7074,7 +7074,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C162</id>
-<qty>58</qty>
+<qty>57</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C162</url>
 <price qty="1" costPrice="1188.48" rPrice="1426.18"/>
 <categoryId>4</categoryId>
@@ -7284,7 +7284,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>ESM263C102</id>
-<qty>49</qty>
+<qty>47</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C102</url>
 <price qty="1" costPrice="1236.27" rPrice="1483.52"/>
 <categoryId>4</categoryId>
@@ -10630,7 +10630,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME20</id>
-<qty>66</qty>
+<qty>65</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME20</url>
 <price qty="1" costPrice="3925.35" rPrice="4710.42"/>
 <categoryId>60</categoryId>
@@ -10780,7 +10780,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGV2ME07</id>
-<qty>70</qty>
+<qty>69</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-motor-protection/PGV2ME07</url>
 <price qty="1" costPrice="3807.42" rPrice="4568.9"/>
 <categoryId>60</categoryId>
@@ -16487,7 +16487,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>NDR12024</id>
-<qty>1043</qty>
+<qty>1041</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR12024</url>
 <price qty="1" costPrice="3323.48" rPrice="3988.18"/>
 <categoryId>30</categoryId>
@@ -26753,7 +26753,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PGVAE11</id>
-<qty>70</qty>
+<qty>68</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-auxilliary-contacts/PGVAE11</url>
 <price qty="1" costPrice="1067.5" rPrice="1281.0"/>
 <categoryId>61</categoryId>
@@ -30272,7 +30272,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KJ112D04PADS1250TA</id>
-<qty>849</qty>
+<qty>804</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KJ112D04PADS1250TA</url>
 <price qty="1" costPrice="1776.12" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -31588,7 +31588,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KJTJ12A4TA</id>
-<qty>839</qty>
+<qty>837</qty>
 <url>https://www.prompower.ru/catalog/sensor-cables/KJTJ12A4TA</url>
 <price qty="1" costPrice="1006.5" rPrice="1207.8"/>
 <categoryId>36</categoryId>
@@ -31684,7 +31684,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>KJTJ8S3TA</id>
-<qty>248</qty>
+<qty>247</qty>
 <url>https://www.prompower.ru/catalog/sensor-cables/KJTJ8S3TA</url>
 <price qty="1" costPrice="1006.5" rPrice="1207.8"/>
 <categoryId>36</categoryId>
@@ -38740,7 +38740,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PLC1D09M7</id>
-<qty>100</qty>
+<qty>93</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-contactors/PLC1D09M7</url>
 <price qty="1" costPrice="1603.28" rPrice="1923.94"/>
 <categoryId>62</categoryId>
@@ -39469,7 +39469,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMY4NAC230</id>
-<qty>3328</qty>
+<qty>3321</qty>
 <url>https://www.prompower.ru/catalog/relays/mini-relays/PMY4NAC230</url>
 <price qty="1" costPrice="913.98" rPrice="1096.78"/>
 <categoryId>9</categoryId>
@@ -39503,7 +39503,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMY4NDC24</id>
-<qty>2422</qty>
+<qty>2413</qty>
 <url>https://www.prompower.ru/catalog/relays/mini-relays/PMY4NDC24</url>
 <price qty="1" costPrice="863.15" rPrice="1035.78"/>
 <categoryId>9</categoryId>
@@ -40960,7 +40960,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMP01E16YR</id>
-<qty>15</qty>
+<qty>14</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-pmp301-modules/PMP01E16YR</url>
 <price qty="1" costPrice="6311.89" rPrice="7195.56"/>
 <categoryId>74</categoryId>
@@ -41104,7 +41104,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMP01E16PX</id>
-<qty>25</qty>
+<qty>24</qty>
 <url>https://www.prompower.ru/catalog/plc/plc-pmp301-modules/PMP01E16PX</url>
 <price qty="1" costPrice="5929.84" rPrice="6760.02"/>
 <categoryId>74</categoryId>
@@ -81278,7 +81278,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PH10101SFE</id>
-<qty>151</qty>
+<qty>150</qty>
 <url>https://www.prompower.ru/catalog/hmi/ph/PH10101SFE</url>
 <price qty="1" costPrice="63549.8" rPrice="70610.89"/>
 <categoryId>100</categoryId>
@@ -102740,7 +102740,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210AB007B</id>
-<qty>28</qty>
+<qty>26</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210AB007B</url>
 <price qty="1" costPrice="16284.97" rPrice="19541.96"/>
 <categoryId>49</categoryId>
@@ -103062,7 +103062,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD210A4055B</id>
-<qty>17</qty>
+<qty>16</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210A4055B</url>
 <price qty="1" costPrice="30980.88" rPrice="37177.06"/>
 <categoryId>49</categoryId>
@@ -103185,7 +103185,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4075B</id>
-<qty>37</qty>
+<qty>33</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4075B</url>
 <price qty="1" costPrice="49995.6" rPrice="59994.72"/>
 <categoryId>42</categoryId>
@@ -103693,7 +103693,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4185B</id>
-<qty>0</qty>
+<qty>10</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4185B</url>
 <price qty="1" costPrice="86388.2" rPrice="103665.84"/>
 <categoryId>42</categoryId>
@@ -107249,7 +107249,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4007B</id>
-<qty>56</qty>
+<qty>52</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4007B</url>
 <price qty="1" costPrice="25519.35" rPrice="30623.22"/>
 <categoryId>42</categoryId>
@@ -107300,7 +107300,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4015B</id>
-<qty>77</qty>
+<qty>76</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4015B</url>
 <price qty="1" costPrice="25717.6" rPrice="30861.12"/>
 <categoryId>42</categoryId>
@@ -107351,7 +107351,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PD310A4022B</id>
-<qty>14</qty>
+<qty>2</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310/PD310A4022B</url>
 <price qty="1" costPrice="27703.15" rPrice="33243.78"/>
 <categoryId>42</categoryId>
@@ -108312,7 +108312,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PMP30124A8</id>
-<qty>179</qty>
+<qty>178</qty>
 <url>https://www.prompower.ru/catalog/plc/pmp301/PMP30124A8</url>
 <price qty="1" costPrice="40997.35" rPrice="46736.98"/>
 <categoryId>73</categoryId>
@@ -108915,7 +108915,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PPS1G0612</id>
-<qty>207</qty>
+<qty>206</qty>
 <url>https://www.prompower.ru/catalog/ethernet-switch/PPS1G0612</url>
 <price qty="1" costPrice="10923.07" rPrice="13107.68"/>
 <categoryId>19</categoryId>
@@ -110362,7 +110362,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PG2R2SDC24</id>
-<qty>3242</qty>
+<qty>3179</qty>
 <url>https://www.prompower.ru/catalog/relays/common-relays/PG2R2SDC24</url>
 <price qty="1" costPrice="538.83" rPrice="646.6"/>
 <categoryId>10</categoryId>
@@ -141318,7 +141318,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>PKLB100P</id>
-<qty>215</qty>
+<qty>212</qty>
 <url>https://www.prompower.ru/catalog/photo-sensors/PKLB100P</url>
 <price qty="1" costPrice="3168.95" rPrice="3521.06"/>
 <categoryId>16</categoryId>
@@ -146027,7 +146027,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112010025</url>
 <price qty="1" costPrice="50603.53" rPrice="53639.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.100.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1000x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146061,7 +146061,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112010028</url>
 <price qty="1" costPrice="53903.28" rPrice="57137.48"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.100.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1000x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146095,7 +146095,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112010030</url>
 <price qty="1" costPrice="57204.19" rPrice="60636.44"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.100.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1000x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146129,7 +146129,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112010040</url>
 <price qty="1" costPrice="59403.64" rPrice="62967.86"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.100.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1000x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146163,7 +146163,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112010050</url>
 <price qty="1" costPrice="63803.7" rPrice="67631.92"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.100.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1000x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146197,7 +146197,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112012025</url>
 <price qty="1" costPrice="53102.23" rPrice="56288.36"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.120.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1200x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146231,7 +146231,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112012028</url>
 <price qty="1" costPrice="55758.6" rPrice="59104.12"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.120.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1200x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146265,7 +146265,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112012030</url>
 <price qty="1" costPrice="58546.19" rPrice="62058.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.120.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1200x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146299,7 +146299,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112012040</url>
 <price qty="1" costPrice="61604.25" rPrice="65300.5"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.120.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1200x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146333,7 +146333,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112012050</url>
 <price qty="1" costPrice="66004.3" rPrice="69964.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.120.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1200x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146367,7 +146367,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112014025</url>
 <price qty="1" costPrice="58303.34" rPrice="61801.54"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.140.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1400x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146401,7 +146401,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112014028</url>
 <price qty="1" costPrice="60503.94" rPrice="64134.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.140.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1400x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146435,7 +146435,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112014030</url>
 <price qty="1" costPrice="62704.55" rPrice="66466.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.140.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1400x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146469,7 +146469,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112014040</url>
 <price qty="1" costPrice="67104.6" rPrice="71130.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.140.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1400x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146503,7 +146503,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112014050</url>
 <price qty="1" costPrice="70404.36" rPrice="74628.62"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.120.140.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x1400x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -146537,7 +146537,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005025</url>
 <price qty="1" costPrice="12045.77" rPrice="12768.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146571,7 +146571,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2102003015</url>
 <price qty="1" costPrice="4840.87" rPrice="5131.32"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.020.030.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 200x300x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146605,7 +146605,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103003020</url>
 <price qty="1" costPrice="5767.38" rPrice="6113.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.030.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x300x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146639,7 +146639,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103003021</url>
 <price qty="1" costPrice="5830.68" rPrice="6180.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.030.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x300x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146673,7 +146673,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004015</url>
 <price qty="1" costPrice="5456.62" rPrice="5784.02"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146707,7 +146707,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004020</url>
 <price qty="1" costPrice="6105.75" rPrice="6472.1"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146741,7 +146741,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004021</url>
 <price qty="1" costPrice="6270.34" rPrice="6646.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146775,7 +146775,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004025</url>
 <price qty="1" costPrice="6600.66" rPrice="6996.7"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146809,7 +146809,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004028</url>
 <price qty="1" costPrice="7040.32" rPrice="7462.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146843,7 +146843,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103004030</url>
 <price qty="1" costPrice="7479.98" rPrice="7928.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.040.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146877,7 +146877,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005015</url>
 <price qty="1" costPrice="5945.77" rPrice="6302.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146911,7 +146911,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005020</url>
 <price qty="1" costPrice="6653.6" rPrice="7052.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146945,7 +146945,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005021</url>
 <price qty="1" costPrice="7023.06" rPrice="7444.44"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -146979,7 +146979,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005025</url>
 <price qty="1" costPrice="7392.51" rPrice="7836.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147013,7 +147013,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005028</url>
 <price qty="1" costPrice="7885.11" rPrice="8358.22"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147047,7 +147047,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2103005030</url>
 <price qty="1" costPrice="8378.87" rPrice="8881.6"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.030.050.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 300x500x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147081,7 +147081,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003015</url>
 <price qty="1" costPrice="5522.23" rPrice="5853.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147115,7 +147115,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003020</url>
 <price qty="1" costPrice="5940.02" rPrice="6296.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147149,7 +147149,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003021</url>
 <price qty="1" costPrice="6270.34" rPrice="6646.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147183,7 +147183,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003025</url>
 <price qty="1" costPrice="6600.66" rPrice="6996.7"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147217,7 +147217,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003028</url>
 <price qty="1" costPrice="7040.32" rPrice="7462.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147251,7 +147251,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104003030</url>
 <price qty="1" costPrice="7479.98" rPrice="7928.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.030.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x300x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147285,7 +147285,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004015</url>
 <price qty="1" costPrice="5662.64" rPrice="6002.4"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147319,7 +147319,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004020</url>
 <price qty="1" costPrice="6335.94" rPrice="6716.1"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147353,7 +147353,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004021</url>
 <price qty="1" costPrice="6688.13" rPrice="7089.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147387,7 +147387,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004025</url>
 <price qty="1" costPrice="7040.32" rPrice="7462.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147421,7 +147421,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004028</url>
 <price qty="1" costPrice="7509.91" rPrice="7960.5"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147455,7 +147455,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104004030</url>
 <price qty="1" costPrice="7979.49" rPrice="8458.26"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.040.040.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147489,7 +147489,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005015</url>
 <price qty="1" costPrice="7501.85" rPrice="7951.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147523,7 +147523,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005020</url>
 <price qty="1" costPrice="8393.83" rPrice="8897.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147557,7 +147557,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005021</url>
 <price qty="1" costPrice="8470.94" rPrice="8979.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147591,7 +147591,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005025</url>
 <price qty="1" costPrice="8569.92" rPrice="9084.12"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147625,7 +147625,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005028</url>
 <price qty="1" costPrice="9141.94" rPrice="9690.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147659,7 +147659,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104005030</url>
 <price qty="1" costPrice="10570.26" rPrice="11204.48"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.050.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x500x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147693,7 +147693,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006015</url>
 <price qty="1" costPrice="8344.34" rPrice="8845.0"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147727,7 +147727,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006020</url>
 <price qty="1" costPrice="8845.0" rPrice="9375.7"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147761,7 +147761,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006021</url>
 <price qty="1" costPrice="9383.64" rPrice="9946.66"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147795,7 +147795,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006025</url>
 <price qty="1" costPrice="9746.19" rPrice="10330.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147829,7 +147829,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006028</url>
 <price qty="1" costPrice="10396.47" rPrice="11020.26"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147863,7 +147863,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104006030</url>
 <price qty="1" costPrice="11046.75" rPrice="11709.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.060.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x600x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147897,7 +147897,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008015</url>
 <price qty="1" costPrice="8970.45" rPrice="9508.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147931,7 +147931,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008020</url>
 <price qty="1" costPrice="9507.94" rPrice="10078.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147965,7 +147965,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008021</url>
 <price qty="1" costPrice="10086.87" rPrice="10692.08"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -147999,7 +147999,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008025</url>
 <price qty="1" costPrice="10478.19" rPrice="11106.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148033,7 +148033,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008028</url>
 <price qty="1" costPrice="11176.81" rPrice="11847.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148067,7 +148067,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2104008030</url>
 <price qty="1" costPrice="11875.43" rPrice="12587.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.040.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 400x800x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148101,7 +148101,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004015</url>
 <price qty="1" costPrice="7501.85" rPrice="7951.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148135,7 +148135,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004020</url>
 <price qty="1" costPrice="8393.83" rPrice="8897.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148169,7 +148169,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004021</url>
 <price qty="1" costPrice="8470.94" rPrice="8979.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148203,7 +148203,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004025</url>
 <price qty="1" costPrice="8569.92" rPrice="9084.12"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148237,7 +148237,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004028</url>
 <price qty="1" costPrice="9141.94" rPrice="9690.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148271,7 +148271,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105004030</url>
 <price qty="1" costPrice="10570.26" rPrice="11204.48"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.050.040.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148305,7 +148305,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005015</url>
 <price qty="1" costPrice="8549.21" rPrice="9062.16"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148339,7 +148339,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005020</url>
 <price qty="1" costPrice="8976.21" rPrice="9514.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148373,7 +148373,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005021</url>
 <price qty="1" costPrice="9845.17" rPrice="10435.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148407,7 +148407,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005025</url>
 <price qty="1" costPrice="10450.57" rPrice="11077.6"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148441,7 +148441,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005028</url>
 <price qty="1" costPrice="11000.72" rPrice="11660.76"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148475,7 +148475,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005030</url>
 <price qty="1" costPrice="11473.75" rPrice="12162.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148509,7 +148509,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105005040</url>
 <price qty="1" costPrice="12682.25" rPrice="13443.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.050.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x500x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148543,7 +148543,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006015</url>
 <price qty="1" costPrice="9856.68" rPrice="10448.08"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148577,7 +148577,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006020</url>
 <price qty="1" costPrice="10329.72" rPrice="10949.5"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148611,7 +148611,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006021</url>
 <price qty="1" costPrice="11156.09" rPrice="11825.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148645,7 +148645,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006025</url>
 <price qty="1" costPrice="11982.47" rPrice="12701.42"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148679,7 +148679,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006028</url>
 <price qty="1" costPrice="12580.96" rPrice="13335.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148713,7 +148713,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105006030</url>
 <price qty="1" costPrice="13083.92" rPrice="13868.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.060.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x600x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148747,7 +148747,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105007020</url>
 <price qty="1" costPrice="10318.21" rPrice="10937.3"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.070.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x700x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148781,7 +148781,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105007025</url>
 <price qty="1" costPrice="11903.06" rPrice="12617.24"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.070.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x700x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148815,7 +148815,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105007028</url>
 <price qty="1" costPrice="12498.09" rPrice="13247.98"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.070.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x700x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148849,7 +148849,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105007030</url>
 <price qty="1" costPrice="12997.6" rPrice="13777.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.070.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x700x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148883,7 +148883,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008015</url>
 <price qty="1" costPrice="11618.77" rPrice="12315.9"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148917,7 +148917,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008020</url>
 <price qty="1" costPrice="12176.98" rPrice="12907.6"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148951,7 +148951,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008021</url>
 <price qty="1" costPrice="13151.83" rPrice="13940.94"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -148985,7 +148985,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008025</url>
 <price qty="1" costPrice="13795.21" rPrice="14622.92"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149019,7 +149019,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008028</url>
 <price qty="1" costPrice="14500.74" rPrice="15370.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149053,7 +149053,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105008030</url>
 <price qty="1" costPrice="15423.79" rPrice="16349.22"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.050.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x800x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149087,7 +149087,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010015</url>
 <price qty="1" costPrice="12780.08" rPrice="13546.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149121,7 +149121,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010020</url>
 <price qty="1" costPrice="13394.68" rPrice="14198.36"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149155,7 +149155,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010021</url>
 <price qty="1" costPrice="14467.36" rPrice="15335.4"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149189,7 +149189,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010025</url>
 <price qty="1" costPrice="15543.49" rPrice="16476.1"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149223,7 +149223,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010028</url>
 <price qty="1" costPrice="16314.62" rPrice="17293.5"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149257,7 +149257,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2105010030</url>
 <price qty="1" costPrice="16966.06" rPrice="17984.02"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.050.100.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 500x1000x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149291,7 +149291,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106004020</url>
 <price qty="1" costPrice="8910.6" rPrice="9445.24"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.060.040.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x400x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149325,7 +149325,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106004021</url>
 <price qty="1" costPrice="9130.43" rPrice="9678.26"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.060.040.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x400x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149359,7 +149359,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106004025</url>
 <price qty="1" costPrice="10336.62" rPrice="10956.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.060.040.25 . Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -149393,7 +149393,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106004028</url>
 <price qty="1" costPrice="10853.4" rPrice="11504.6"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.060.040.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149427,7 +149427,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106004030</url>
 <price qty="1" costPrice="11287.3" rPrice="11964.54"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_1o.jpg</picture>
 <name>Шкаф электротехнический 21.060.040.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149461,7 +149461,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005015</url>
 <price qty="1" costPrice="9890.06" rPrice="10483.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149495,7 +149495,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005020</url>
 <price qty="1" costPrice="10384.96" rPrice="11008.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149529,7 +149529,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005021</url>
 <price qty="1" costPrice="11297.66" rPrice="11975.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149563,7 +149563,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005028</url>
 <price qty="1" costPrice="12648.87" rPrice="13407.8"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149597,7 +149597,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106005030</url>
 <price qty="1" costPrice="12045.77" rPrice="12768.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.050.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x500x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149631,7 +149631,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006015</url>
 <price qty="1" costPrice="10297.49" rPrice="10915.34"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149665,7 +149665,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006020</url>
 <price qty="1" costPrice="10696.87" rPrice="11338.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149699,7 +149699,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006021</url>
 <price qty="1" costPrice="11773.0" rPrice="12479.38"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149733,7 +149733,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006025</url>
 <price qty="1" costPrice="12408.32" rPrice="13152.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149767,7 +149767,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006028</url>
 <price qty="1" costPrice="13029.83" rPrice="13811.62"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149801,7 +149801,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006030</url>
 <price qty="1" costPrice="13680.11" rPrice="14500.92"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149835,7 +149835,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006040</url>
 <price qty="1" costPrice="15851.94" rPrice="16803.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149869,7 +149869,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106006050</url>
 <price qty="1" costPrice="16501.08" rPrice="17491.14"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.060.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x600x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149903,7 +149903,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008015</url>
 <price qty="1" costPrice="11888.09" rPrice="12601.38"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149937,7 +149937,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008020</url>
 <price qty="1" costPrice="12441.7" rPrice="13188.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -149971,7 +149971,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008021</url>
 <price qty="1" costPrice="13377.42" rPrice="14180.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150005,7 +150005,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008025</url>
 <price qty="1" costPrice="13904.55" rPrice="14738.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150039,7 +150039,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008028</url>
 <price qty="1" costPrice="14599.72" rPrice="15475.7"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150073,7 +150073,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008030</url>
 <price qty="1" costPrice="13872.32" rPrice="14704.66"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150107,7 +150107,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008040</url>
 <price qty="1" costPrice="18987.11" rPrice="20126.34"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150141,7 +150141,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106008050</url>
 <price qty="1" costPrice="22001.43" rPrice="23321.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.060.080.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x800x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150175,7 +150175,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010015</url>
 <price qty="1" costPrice="16288.15" rPrice="17265.44"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150209,7 +150209,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010020</url>
 <price qty="1" costPrice="17069.64" rPrice="18093.82"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150243,7 +150243,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010021</url>
 <price qty="1" costPrice="18436.96" rPrice="19543.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150277,7 +150277,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010025</url>
 <price qty="1" costPrice="19800.83" rPrice="20988.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150311,7 +150311,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010028</url>
 <price qty="1" costPrice="20901.13" rPrice="22155.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150345,7 +150345,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010030</url>
 <price qty="1" costPrice="21594.0" rPrice="22889.64"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150379,7 +150379,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010040</url>
 <price qty="1" costPrice="24652.06" rPrice="26131.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150413,7 +150413,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106010050</url>
 <price qty="1" costPrice="28602.09" rPrice="30318.22"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.100.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1000x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150447,7 +150447,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106012025</url>
 <price qty="1" costPrice="22001.43" rPrice="23321.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.120.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1200x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150481,7 +150481,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106012028</url>
 <price qty="1" costPrice="22551.58" rPrice="23904.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.120.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1200x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150515,7 +150515,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106012030</url>
 <price qty="1" costPrice="23058.0" rPrice="24441.48"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.120.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1200x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150549,7 +150549,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106012040</url>
 <price qty="1" costPrice="28877.17" rPrice="30609.8"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.120.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1200x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150583,7 +150583,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106012050</url>
 <price qty="1" costPrice="33002.15" rPrice="34982.28"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.120.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1200x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150617,7 +150617,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106014025</url>
 <price qty="1" costPrice="28602.09" rPrice="30318.22"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.140.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150651,7 +150651,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106014028</url>
 <price qty="1" costPrice="30252.55" rPrice="32067.7"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.140.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150685,7 +150685,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106014030</url>
 <price qty="1" costPrice="31901.85" rPrice="33815.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.140.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150719,7 +150719,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106014040</url>
 <price qty="1" costPrice="37402.21" rPrice="39646.34"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.140.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1400x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150753,7 +150753,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2106014050</url>
 <price qty="1" costPrice="40703.11" rPrice="43145.3"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.060.140.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 600x1400x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -150787,7 +150787,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006015</url>
 <price qty="1" costPrice="15752.96" rPrice="16698.14"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150821,7 +150821,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006020</url>
 <price qty="1" costPrice="16390.58" rPrice="17374.02"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150855,7 +150855,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006021</url>
 <price qty="1" costPrice="17623.25" rPrice="18680.64"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150889,7 +150889,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006025</url>
 <price qty="1" costPrice="17601.38" rPrice="18657.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150923,7 +150923,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006028</url>
 <price qty="1" costPrice="18151.53" rPrice="19240.62"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150957,7 +150957,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006030</url>
 <price qty="1" costPrice="18701.68" rPrice="19823.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -150991,7 +150991,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006040</url>
 <price qty="1" costPrice="20791.79" rPrice="22039.3"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151025,7 +151025,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108006050</url>
 <price qty="1" costPrice="24202.04" rPrice="25654.16"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.060.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x600x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151059,7 +151059,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008015</url>
 <price qty="1" costPrice="16071.77" rPrice="17036.08"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151093,7 +151093,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008020</url>
 <price qty="1" costPrice="16875.13" rPrice="17887.64"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151127,7 +151127,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008021</url>
 <price qty="1" costPrice="17403.42" rPrice="18447.62"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151161,7 +151161,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008025</url>
 <price qty="1" costPrice="17601.38" rPrice="18657.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151195,7 +151195,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008028</url>
 <price qty="1" costPrice="18151.53" rPrice="19240.62"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151229,7 +151229,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008030</url>
 <price qty="1" costPrice="18854.75" rPrice="19986.04"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151263,7 +151263,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008040</url>
 <price qty="1" costPrice="21759.74" rPrice="23065.32"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151297,7 +151297,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108008050</url>
 <price qty="1" costPrice="25301.19" rPrice="26819.26"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_2o.jpg</picture>
 <name>Шкаф электротехнический 21.080.080.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x800x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод,</name>
@@ -151331,7 +151331,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010015</url>
 <price qty="1" costPrice="16798.02" rPrice="17805.9"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.15. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x150, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151365,7 +151365,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010020</url>
 <price qty="1" costPrice="17876.45" rPrice="18949.04"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x200, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151399,7 +151399,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010021</url>
 <price qty="1" costPrice="18755.77" rPrice="19881.12"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.21. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x210, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151433,7 +151433,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010025</url>
 <price qty="1" costPrice="19800.83" rPrice="20988.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151467,7 +151467,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010028</url>
 <price qty="1" costPrice="20901.13" rPrice="22155.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151501,7 +151501,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010030</url>
 <price qty="1" costPrice="21297.06" rPrice="22574.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151535,7 +151535,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010040</url>
 <price qty="1" costPrice="25686.75" rPrice="27227.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151569,7 +151569,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108010050</url>
 <price qty="1" costPrice="26951.64" rPrice="28568.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.100.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1000x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151603,7 +151603,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108012025</url>
 <price qty="1" costPrice="24202.04" rPrice="25654.16"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.120.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1200x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151637,7 +151637,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108012028</url>
 <price qty="1" costPrice="25301.19" rPrice="26819.26"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.120.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1200x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151671,7 +151671,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108012030</url>
 <price qty="1" costPrice="26808.92" rPrice="28417.46"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.120.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1200x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151705,7 +151705,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108012040</url>
 <price qty="1" costPrice="36280.04" rPrice="38456.84"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.120.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1200x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151739,7 +151739,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108012050</url>
 <price qty="1" costPrice="40703.11" rPrice="43145.3"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.120.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1200x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151773,7 +151773,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108014025</url>
 <price qty="1" costPrice="27501.79" rPrice="29151.9"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.140.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1400x250, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151807,7 +151807,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108014028</url>
 <price qty="1" costPrice="31901.85" rPrice="33815.96"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.140.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1400x280, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151841,7 +151841,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108014030</url>
 <price qty="1" costPrice="36434.26" rPrice="38620.32"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.140.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1400x300, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151875,7 +151875,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108014040</url>
 <price qty="1" costPrice="41802.26" rPrice="44310.4"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.140.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1400x400, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151909,7 +151909,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2108014050</url>
 <price qty="1" costPrice="46203.47" rPrice="48975.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_4o.jpg</picture>
 <name>Шкаф электротехнический 21.080.140.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 800x1400x500, cтепень защиты IP65, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151943,7 +151943,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008020</url>
 <price qty="1" costPrice="26181.66" rPrice="27752.56"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x200, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -151977,7 +151977,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008025</url>
 <price qty="1" costPrice="24752.19" rPrice="26237.32"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152011,7 +152011,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008028</url>
 <price qty="1" costPrice="26401.49" rPrice="27985.58"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152045,7 +152045,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008030</url>
 <price qty="1" costPrice="28436.36" rPrice="30142.54"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152079,7 +152079,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008040</url>
 <price qty="1" costPrice="33002.15" rPrice="34982.28"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152113,7 +152113,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110008050</url>
 <price qty="1" costPrice="38502.51" rPrice="40812.66"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.100.080.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x800x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152147,7 +152147,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110010025</url>
 <price qty="1" costPrice="33002.15" rPrice="34982.28"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.100.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1000x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152181,7 +152181,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110010028</url>
 <price qty="1" costPrice="36301.91" rPrice="38480.02"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.100.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1000x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152215,7 +152215,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110010030</url>
 <price qty="1" costPrice="42055.47" rPrice="44578.8"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.100.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1000x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152249,7 +152249,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110010040</url>
 <price qty="1" costPrice="46203.47" rPrice="48975.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.100.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1000x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152283,7 +152283,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110010050</url>
 <price qty="1" costPrice="51703.83" rPrice="54806.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.100.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1000x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152317,7 +152317,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110012025</url>
 <price qty="1" costPrice="44490.87" rPrice="47160.32"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.120.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1200x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152351,7 +152351,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110012028</url>
 <price qty="1" costPrice="46715.64" rPrice="49518.58"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.120.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1200x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152385,7 +152385,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110012030</url>
 <price qty="1" costPrice="49052.06" rPrice="51995.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.120.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1200x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152419,7 +152419,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110012040</url>
 <price qty="1" costPrice="51703.83" rPrice="54806.06"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.120.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1200x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152453,7 +152453,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110012050</url>
 <price qty="1" costPrice="57204.19" rPrice="60636.44"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.120.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1200x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152487,7 +152487,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110014025</url>
 <price qty="1" costPrice="55896.72" rPrice="59250.52"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.140.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1400x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152521,7 +152521,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110014028</url>
 <price qty="1" costPrice="58691.21" rPrice="62212.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.140.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1400x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152555,7 +152555,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110014030</url>
 <price qty="1" costPrice="61626.11" rPrice="65323.68"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.140.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1400x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152589,7 +152589,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110014040</url>
 <price qty="1" costPrice="63803.7" rPrice="67631.92"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.140.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1400x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152623,7 +152623,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2110014050</url>
 <price qty="1" costPrice="67104.6" rPrice="71130.88"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_5o.jpg</picture>
 <name>Шкаф электротехнический 21.100.140.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1000x1400x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный вво</name>
@@ -152657,7 +152657,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008020</url>
 <price qty="1" costPrice="44553.02" rPrice="47226.2"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.20. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x200, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152691,7 +152691,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008025</url>
 <price qty="1" costPrice="47302.62" rPrice="50140.78"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.25. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x250, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152725,7 +152725,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008028</url>
 <price qty="1" costPrice="50603.53" rPrice="53639.74"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.28. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x280, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152759,7 +152759,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008030</url>
 <price qty="1" costPrice="53903.28" rPrice="57137.48"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.30. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x300, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152793,7 +152793,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008040</url>
 <price qty="1" costPrice="56103.89" rPrice="59470.12"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.40. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x400, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
@@ -152827,7 +152827,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <qty>0</qty>
 <url>https://www.prompower.ru/catalog/metal-cabinets/2112008050</url>
 <price qty="1" costPrice="60503.94" rPrice="64134.18"/>
-<categoryId>104</categoryId>
+<categoryId>105</categoryId>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3.jpg</picture>
 <picture>https://www.prompower.ru/catalog/products/SHkafy_serii_dm_versiia_3o.jpg</picture>
 <name>Шкаф электротехнический 21.120.080.50. Корпус навесной металлический с монтажной панелью, ШхВхГ: 1200x800x500, cтепень защиты IP55, цвет RAL7035, 1 дверь, 2 точечных замка, 2 шарнира на одной двери, 4 кронштейна настенного крепления, 1 кабельный ввод</name>
