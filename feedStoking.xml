@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 08:52 20.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 09:48 21.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -140549,7 +140549,7 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 </offer>
 <offer>
 <id>P2S3004110B</id>
-<qty>1</qty>
+<qty>0</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-300/P2S3004110B</url>
 <price qty="1" costPrice="156466.02" rPrice="187759.22"/>
 <categoryId>28</categoryId>
