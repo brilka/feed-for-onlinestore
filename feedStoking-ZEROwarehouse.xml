@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 10:41 28.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 10:52 29.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -153453,33 +153453,6 @@ rPrice – рекомендуемая (прайсовая) цена продаж
 <width>200</width>
 <height>155</height>
 <depth>300</depth>
-</offer>
-<offer>
-<id>IPSEUN01</id>
-<qty>0</qty>
-<url>https://www.prompower.ru/catalog/stainless-steel-cabinets/IPSEUN01</url>
-<price qty="1" costPrice="2552.85" rPrice="2836.5"/>
-<categoryId>103</categoryId>
-<picture>https://brilka.github.io/feed-for-onlinestore/1.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/2.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/3.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/4.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/5.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/6.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/7.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/8.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/9.png</picture>
-<picture>https://brilka.github.io/feed-for-onlinestore/10.png</picture>
-<name>Кронштейн настенного крепления усиленный, из нерж. стали</name>
-<partNumber>IPSEUN.01</partNumber>
-<vendor>Prompower</vendor>
-<description><![CDATA[Кронштейн настенного крепления усиленный, из нерж. стали]]></description>
-<docFile url="https://www.prompower.ru/docs/referenceList.pdf" name="Краткий референс-лист проектов по автоматизации"/>
-<docFile url="https://www.prompower.ru/docs/stainless-steel-cabinets/PROMPOWER_StainlessSteelCabinets.pdf" name="Документация"/>
-<docFile url="https://www.prompower.ru/docs/stainless-steel-cabinets/stainless_steel_cabinets_catalog.pdf" name="Документация"/>
-<docFile url="https://www.prompower.ru/legal/data_policy.pdf" name="Документация"/>
-<docFile url="https://github.com/brilka/feed-for-onlinestore/raw/cc58148495a4db33e65ae255e720914c295e4fb0/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D1%8B%20%D0%A2%D0%A0%20%D0%A2%D0%A1.pdf" name="Ссылка на сертификаты ТР ТС"/>
-<unitID>шт</unitID>
 </offer>
 <offer>
 <id>IPSEN01</id>
