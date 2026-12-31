@@ -3,7 +3,7 @@
 <name>Prompower и Unimat</name>
 <company>Мотрум</company>
 <url>https://brilka.github.io/feed-for-onlinestore/</url>
-<!-- Дата и время создания XML-feed (МСК): 10:35 30.12.2026 -->
+<!-- Дата и время создания XML-feed (МСК): 10:38 31.12.2026 -->
 <categories>
 <category id="44">ПЛК (программируемые логические контроллеры)</category>
 <category id="45" parentId="44">ПЛК PMP20</category>
@@ -5860,7 +5860,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>ESM263C62</id>
-<qty>196</qty>
+<qty>176</qty>
 <url>https://www.prompower.ru/catalog/mcb/ESM263C62</url>
 <price qty="1" costPrice="1285.69" rPrice="1671.4"/>
 <categoryId>4</categoryId>
@@ -16460,7 +16460,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>HDR6024</id>
-<qty>32</qty>
+<qty>28</qty>
 <url>https://www.prompower.ru/catalog/power-hdr/HDR6024</url>
 <price qty="1" costPrice="1909.77" rPrice="2482.7"/>
 <categoryId>29</categoryId>
@@ -16775,7 +16775,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>HDR3024</id>
-<qty>15</qty>
+<qty>13</qty>
 <url>https://www.prompower.ru/catalog/power-hdr/HDR3024</url>
 <price qty="1" costPrice="1566.29" rPrice="2036.18"/>
 <categoryId>29</categoryId>
@@ -16845,7 +16845,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>MDR6024</id>
-<qty>1001</qty>
+<qty>996</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-mdr/MDR6024</url>
 <price qty="1" costPrice="2049.6" rPrice="2664.48"/>
 <categoryId>101</categoryId>
@@ -17229,7 +17229,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>NDR12012</id>
-<qty>434</qty>
+<qty>429</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR12012</url>
 <price qty="1" costPrice="3067.83" rPrice="3988.18"/>
 <categoryId>30</categoryId>
@@ -17264,7 +17264,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>NDR12024</id>
-<qty>848</qty>
+<qty>828</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR12024</url>
 <price qty="1" costPrice="3067.83" rPrice="3988.18"/>
 <categoryId>30</categoryId>
@@ -17649,7 +17649,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>NDR24024</id>
-<qty>326</qty>
+<qty>324</qty>
 <url>https://www.prompower.ru/catalog/power-supply/power-ndr/NDR24024</url>
 <price qty="1" costPrice="4410.77" rPrice="5734.0"/>
 <categoryId>30</categoryId>
@@ -32546,7 +32546,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>KT112D08PBD350LY</id>
-<qty>55</qty>
+<qty>53</qty>
 <url>https://www.prompower.ru/catalog/inductive-sensors/KT112D08PBD350LY</url>
 <price qty="1" costPrice="1639.49" rPrice="2131.34"/>
 <categoryId>76</categoryId>
@@ -40705,7 +40705,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PLC1D25M7</id>
-<qty>100</qty>
+<qty>91</qty>
 <url>https://www.prompower.ru/catalog/pulse-nka/pulse-contactors/PLC1D25M7</url>
 <price qty="1" costPrice="2303.92" rPrice="2995.1"/>
 <categoryId>62</categoryId>
@@ -106435,7 +106435,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD150A4220B</id>
-<qty>35</qty>
+<qty>34</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd150/PD150A4220B</url>
 <price qty="1" costPrice="41033.29" rPrice="53343.28"/>
 <categoryId>70</categoryId>
@@ -106476,7 +106476,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD150A4185B</id>
-<qty>23</qty>
+<qty>12</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd150/PD150A4185B</url>
 <price qty="1" costPrice="33221.54" rPrice="43188.0"/>
 <categoryId>70</categoryId>
@@ -107170,7 +107170,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD210AB015B</id>
-<qty>147</qty>
+<qty>145</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd210/PD210AB015B</url>
 <price qty="1" costPrice="16773.12" rPrice="21805.06"/>
 <categoryId>49</categoryId>
@@ -111990,7 +111990,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>PD310D4055B</id>
-<qty>9</qty>
+<qty>8</qty>
 <url>https://www.prompower.ru/catalog/inverters/pd310-ip54/PD310D4055B</url>
 <price qty="1" costPrice="37848.71" rPrice="32171.4"/>
 <categoryId>51</categoryId>
@@ -146180,7 +146180,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>P2S300411B</id>
-<qty>13</qty>
+<qty>11</qty>
 <url>https://www.prompower.ru/catalog/softstarters/p2s-300/P2S300411B</url>
 <price qty="1" costPrice="48546.62" rPrice="63110.6"/>
 <categoryId>28</categoryId>
@@ -171527,7 +171527,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN8300EH100AA0</id>
-<qty>6985</qty>
+<qty>6935</qty>
 <price qty="1" costPrice="180.48" rPrice="218.38"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -171743,7 +171743,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2314HF320XB0</id>
-<qty>36</qty>
+<qty>35</qty>
 <price qty="1" costPrice="21192.71" rPrice="25643.18"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -173656,7 +173656,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2320HB220XA0</id>
-<qty>7</qty>
+<qty>8</qty>
 <price qty="1" costPrice="9441.39" rPrice="11424.08"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -173683,7 +173683,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2320HD220XA0</id>
-<qty>18</qty>
+<qty>19</qty>
 <price qty="1" costPrice="17415.75" rPrice="21073.06"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
@@ -175494,7 +175494,7 @@ https://github.com/brilka/feed-for-onlinestore/blob/cc58148495a4db33e65ae255e720
 </offer>
 <offer>
 <id>UN2881ST400AA0</id>
-<qty>9</qty>
+<qty>10</qty>
 <price qty="1" costPrice="18465.36" rPrice="22343.08"/>
 <picture>https://unimat-russia.ru/uploads/product-1654003344077-0.4960815358606392.png</picture>
 <picture>https://unimat-russia.ru/uploads/product-1654005665354-0.5424921694625866.jpg</picture>
